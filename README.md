@@ -1,2 +1,2 @@
-# BadgesModrinth
-badges and boring shi- i mean stuff
+# Badges For My modrinth mod
+badges and boring ~~shit~~ i mean stuff
